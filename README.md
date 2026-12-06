@@ -22,7 +22,7 @@ Run these inside Claude Code:
 Then type `/roblox-model` followed by your creature sentence, and attach your image.
 
 ### Option 2: Claude app (desktop or claude.ai)
-1. Download **`roblox-model.skill`** from the [Releases](../../releases) page.
+1. Download **[`roblox-model.skill`](https://github.com/twinplayz-yt/roblox-model/raw/main/roblox-model.skill)** (it's also at the top of this repo).
 2. Upload it in the Skills section of Claude's settings.
 3. In a new chat, attach your image and type `/roblox-model` followed by your sentence.
 
