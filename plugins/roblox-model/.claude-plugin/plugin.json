@@ -1,0 +1,10 @@
+{
+  "name": "roblox-model",
+  "version": "1.0.0",
+  "description": "Turn a reference image and a one-line description into a Roblox-ready creature model built in Blender. Type /roblox-model.",
+  "author": { "name": "TwinPlayz" },
+  "homepage": "https://github.com/twinplayz-yt/roblox-model",
+  "repository": "https://github.com/twinplayz-yt/roblox-model",
+  "license": "MIT",
+  "keywords": ["roblox", "blender", "3d", "modeling", "creature", "low-poly", "voxel"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "roblox-model",
+  "owner": { "name": "TwinPlayz" },
+  "metadata": {
+    "description": "Roblox creature modelling for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "roblox-model",
+      "source": "./plugins/roblox-model",
+      "description": "Turn a reference image and a one-line description into a Roblox-ready creature model built in Blender.",
+      "version": "1.0.0",
+      "category": "game-development",
+      "keywords": ["roblox", "blender", "3d"]
+    }
+  ]
+}
